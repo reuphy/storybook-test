@@ -29,6 +29,11 @@
               {
                 "glob": "**/*",
                 "input": "public"
+              },
+              {
+                "glob": "**/*",
+                "input": "./node_modules/@craftzing/angular-ui-library/assets",
+                "output": "/assets/"
               }
             ],
             "styles": [
